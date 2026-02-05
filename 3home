@@ -1,0 +1,4 @@
+good=int(input("баа"))
+foot=int(inpyut("кун"))
+gokd=good*foot
+p
